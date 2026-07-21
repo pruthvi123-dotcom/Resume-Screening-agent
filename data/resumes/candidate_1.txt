@@ -1,0 +1,46 @@
+JOHN SMITH
+john.smith@email.com | linkedin.com/in/johnsmith | GitHub: github.com/johnsmith
+Seattle, WA
+
+SUMMARY
+Experienced backend engineer with 8 years of professional experience building distributed systems. Passionate about clean code, mentoring, and system design. Led teams of 3-5 engineers.
+
+PROFESSIONAL EXPERIENCE
+
+Senior Backend Engineer | CloudStart Inc. (2021 - Present, 2 years)
+- Architected microservices migration project serving 2M+ requests/day
+- Led 4-person team through API redesign and improved response times by 40%
+- Mentored 2 junior engineers on system design and best practices
+- Tech stack: Python, FastAPI, PostgreSQL, AWS (ECS, RDS, S3), Docker, Redis
+
+Backend Engineer | DataFlow Systems (2018 - 2021, 3 years)
+- Built real-time data processing pipelines using Python and Kafka
+- Optimized database queries reducing latency from 500ms to 100ms
+- Implemented CI/CD pipelines using Jenkins and GitLab
+- Deployed microservices to Kubernetes clusters with 99.9% uptime
+- Tech stack: Python, Go, PostgreSQL, Kafka, Kubernetes, GCP
+
+Software Engineer | StartupXYZ (2016 - 2018, 2 years)
+- Built REST APIs serving 500K users
+- Implemented caching layer with Redis reducing load times by 60%
+- Tech stack: Python, Django, PostgreSQL
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of Washington, 2016
+
+SKILLS
+Languages: Python (expert), Go (advanced), JavaScript (intermediate)
+Databases: PostgreSQL, MongoDB, Redis
+Cloud: AWS (ECS, RDS, S3, Lambda), GCP (Compute, Cloud SQL)
+Tools & Platforms: Docker, Kubernetes, Git, Kafka, RabbitMQ, Jenkins
+Methodologies: Microservices, REST APIs, System Design, Agile
+
+CERTIFICATIONS
+- AWS Solutions Architect Associate (2021)
+- Kubernetes Application Developer (2020)
+
+ACHIEVEMENTS
+- Reduced infrastructure costs by $100K/year through optimization
+- Speaker at PyCon US 2022 on "Scaling Python Microservices"
+- 800+ GitHub stars across open-source projects

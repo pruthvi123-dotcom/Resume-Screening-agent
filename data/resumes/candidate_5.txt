@@ -1,0 +1,55 @@
+DR. ELIZABETH MARTINEZ
+elizabeth.martinez@email.com | PhD, MSc
+New York, NY
+
+PROFESSIONAL BACKGROUND
+PhD Computer Science with 9 years R&D focus in machine learning systems. Recent transition to backend engineering for ML infrastructure.
+
+CURRENT POSITION
+
+ML Systems Engineer | AI Labs Inc. (2022 - Present, 1 year)
+- Built Python-based ML pipeline orchestration system
+- Optimized data processing for ML workloads
+- Experience with cloud infrastructure (AWS SageMaker)
+- Tech: Python, PostgreSQL, TensorFlow, Kubernetes basics, AWS
+
+RESEARCH & ACADEMIA
+
+Research Scientist | Tech University (2015 - 2022, 7 years)
+- Developed distributed machine learning systems
+- Published 15 peer-reviewed papers on parallel computing
+- Led lab team of 6 graduate students
+- Tech: Python, Scala, distributed systems research
+
+EDUCATION
+PhD Computer Science (Distributed Machine Learning)
+Tech University, 2015
+GPA: 3.95/4.0
+
+MSc Computer Science
+Tech University, 2013
+
+BSc Mathematics & Computer Science
+State College, 2011
+
+TECHNICAL SKILLS
+Languages: Python (expert), Scala (intermediate), C++ (intermediate)
+ML Systems: TensorFlow, PyTorch, Ray, Spark
+Databases: PostgreSQL (intermediate), Cassandra (research)
+Cloud: AWS (SageMaker, EC2, S3), GCP (research level)
+Tools: Docker, Git, Linux, Jupyter
+
+RESEARCH FOCUS
+- Distributed computing systems
+- ML infrastructure and pipelines
+- Performance optimization
+
+PUBLICATIONS
+- 15 peer-reviewed conference papers
+- H-index: 18
+
+LIMITATIONS
+- Limited experience with REST API design
+- Minimal DevOps/ops experience
+- No microservices architecture experience
+- Career focused on research vs production systems

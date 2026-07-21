@@ -1,0 +1,40 @@
+SARAH JOHNSON
+sarah.j@email.com | (415) 555-0123
+San Francisco, CA
+
+PROFESSIONAL SUMMARY
+Full-stack developer with 5 years of experience, transitioning focus to backend systems. Strong JavaScript skills with growing expertise in Python.
+
+WORK EXPERIENCE
+
+Full Stack Developer | WebApps Co. (2021 - Present, 2 years)
+- Developed both frontend (React) and backend (Node.js) features
+- Built REST APIs for mobile applications
+- Some experience with PostgreSQL and basic Docker usage
+- Tech: JavaScript, React, Node.js, Express, PostgreSQL
+
+Junior Backend Developer | TechStartup (2019 - 2021, 2 years)
+- Wrote Python scripts for data processing
+- Maintained legacy Django application
+- Assisted with AWS deployments
+- Tech: Python, Django, PostgreSQL, some AWS
+
+EDUCATION
+Bachelor of Arts in Computer Science
+State University, 2019
+
+SKILLS
+Languages: JavaScript (expert), Python (intermediate), HTML/CSS
+Frontend: React, Vue.js
+Backend: Node.js, Express, Django
+Databases: PostgreSQL, MongoDB basics
+Cloud: AWS (basic knowledge), Heroku deployment experience
+Tools: Git, Docker (basic), Linux
+
+PROJECTS
+- E-commerce platform with React frontend and Node.js backend
+- Django REST API for task management application
+- Personal blog built with Next.js
+
+CERTIFICATIONS
+- Google Cloud Associate Cloud Engineer (2023)

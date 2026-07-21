@@ -1,0 +1,36 @@
+Senior Backend Engineer - Remote
+
+Company: TechCorp Solutions
+Location: Remote
+
+About the Role:
+We're seeking a Senior Backend Engineer to lead our microservices architecture and mentor junior engineers. You'll work with Python, Go, and cloud infrastructure to build scalable systems serving millions of users.
+
+Key Responsibilities:
+- Design and implement scalable backend systems
+- Lead technical decisions and architecture reviews
+- Mentor junior developers and conduct code reviews
+- Collaborate with DevOps on deployment and monitoring
+- Optimize database queries and system performance
+
+Required Skills:
+- 7+ years of backend development experience
+- Strong proficiency in Python or Go
+- Expert-level knowledge of REST APIs and microservices
+- Experience with AWS or GCP
+- PostgreSQL and Redis experience
+- Docker and Kubernetes proficiency
+- Git and CI/CD pipelines
+- Strong communication skills
+
+Preferred Qualifications:
+- Experience with message queues (RabbitMQ, Kafka)
+- Machine learning pipeline experience
+- Open source contributions
+- Experience with gRPC
+- Leadership/mentoring experience
+
+Nice to Have:
+- Rust experience
+- Distributed systems knowledge
+- Published technical blog

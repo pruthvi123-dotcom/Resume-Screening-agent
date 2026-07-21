@@ -1,0 +1,134 @@
+[
+  {
+    "candidate_name": "Michael Chen",
+    "relevance_score": 96,
+    "match_summary": "Exceptional match with 12 years of backend expertise. Deep knowledge of microservices, distributed systems, and all required technologies. Exceeds requirements in most areas.",
+    "strengths": [
+      "12 years backend experience - significantly exceeds 7+ requirement",
+      "Expert Python and Go - both required skills mastered",
+      "Microservices architecture expert with proven scale track record",
+      "Kubernetes expert with production experience",
+      "AWS deep expertise across multiple services",
+      "Message queue experience (Kafka, RabbitMQ)",
+      "Strong mentoring and leadership background",
+      "Published author on distributed systems"
+    ],
+    "gaps": [
+      "Rust listed as intermediate - only 'nice to have'",
+      "gRPC knowledge not explicitly mentioned but likely has it given Kafka/messaging expertise"
+    ],
+    "required_met": "11/11",
+    "preferred_met": "8/9",
+    "recommendation": "Strong hire",
+    "resume_file": "candidate_3.txt"
+  },
+  {
+    "candidate_name": "John Smith",
+    "relevance_score": 85,
+    "match_summary": "Strong match with solid 8 years of backend experience. Meets most core requirements. Good system design knowledge and AWS expertise. Missing some advanced distributed systems experience.",
+    "strengths": [
+      "8 years backend experience - meets requirement",
+      "Python expert with FastAPI/Django experience",
+      "AWS proficiency with core services (ECS, RDS, S3)",
+      "PostgreSQL optimization expertise",
+      "Docker containerization experience",
+      "Redis caching implementation",
+      "Mentoring experience (led 4-person team)",
+      "Published technical speaker at PyCon"
+    ],
+    "gaps": [
+      "Go experience not mentioned - preferred skill missing",
+      "Kafka/message queue experience not clearly stated",
+      "Kubernetes experience limited - mentions deployment but not architecture",
+      "No gRPC mentioned",
+      "Leadership/mentoring limited to small team"
+    ],
+    "required_met": "10/11",
+    "preferred_met": "6/9",
+    "recommendation": "Consider",
+    "resume_file": "candidate_1.txt"
+  },
+  {
+    "candidate_name": "Alex Rodriguez",
+    "relevance_score": 62,
+    "match_summary": "Good foundational match with relevant tech stack but junior level. Meets core requirements but lacks depth and scale experience needed for senior role. Best for intermediate role.",
+    "strengths": [
+      "Python with FastAPI - matches required tech",
+      "PostgreSQL experience",
+      "Docker containerization",
+      "AWS basics with RDS knowledge",
+      "4 years backend experience - entry-level for senior role",
+      "Open source contribution (Flask library)"
+    ],
+    "gaps": [
+      "Only 4 years experience vs. 7+ required",
+      "No Go language experience",
+      "Kubernetes experience not mentioned",
+      "Limited to single company in backend role",
+      "No team leadership or mentoring",
+      "Limited AWS breadth (only RDS mentioned)",
+      "No message queue experience",
+      "No system design or architecture experience noted"
+    ],
+    "required_met": "7/11",
+    "preferred_met": "2/9",
+    "recommendation": "Pass",
+    "resume_file": "candidate_4.txt"
+  },
+  {
+    "candidate_name": "Sarah Johnson",
+    "relevance_score": 58,
+    "match_summary": "Moderate fit with growing backend experience. Transitioning from full-stack to backend. Meets some core requirements but lacks depth in required areas. Better suited for mid-level role.",
+    "strengths": [
+      "Python intermediate level with Django",
+      "PostgreSQL experience",
+      "REST API design and implementation",
+      "Basic Docker knowledge",
+      "AWS exposure through Heroku/basic services",
+      "Growing backend focus (2 years backend-focused roles)"
+    ],
+    "gaps": [
+      "Only 5 years total experience (less than 7+ required)",
+      "Python is intermediate - role requires expert",
+      "No Go language experience",
+      "No Kubernetes mentioned - only basic Docker",
+      "Limited to small companies/projects",
+      "No team leadership or mentoring",
+      "REST API experience but no advanced system design",
+      "Limited cloud platform breadth",
+      "No message queue, caching optimization, or distributed systems experience"
+    ],
+    "required_met": "6/11",
+    "preferred_met": "1/9",
+    "recommendation": "Pass",
+    "resume_file": "candidate_2.txt"
+  },
+  {
+    "candidate_name": "Dr. Elizabeth Martinez",
+    "relevance_score": 48,
+    "match_summary": "Over-specialized with strong Python skills but limited production backend experience. Research background in ML systems does not map well to operational backend role. Better fit for ML infrastructure team.",
+    "strengths": [
+      "Python expert with 9 years technical depth",
+      "Distributed systems theoretical knowledge",
+      "Cloud platform exposure (AWS SageMaker, EC2)",
+      "Team leadership (led 6-person research lab)",
+      "PostgreSQL knowledge",
+      "Linux and Git proficiency"
+    ],
+    "gaps": [
+      "Only 1 year in production backend role - doesn't meet 7+ requirement",
+      "Research-focused background, not production systems",
+      "No Go or Rust experience",
+      "Limited REST API design experience",
+      "No microservices architecture experience",
+      "No Kubernetes or container orchestration production use",
+      "Limited DevOps or operational experience",
+      "Research-level knowledge doesn't translate to production needs",
+      "No real-time system or message queue experience in production"
+    ],
+    "required_met": "4/11",
+    "preferred_met": "1/9",
+    "recommendation": "Pass",
+    "resume_file": "candidate_5.txt"
+  }
+]

@@ -1,0 +1,61 @@
+MICHAEL CHEN
+michael.chen@email.com | github.com/mchen
+Boston, MA
+
+EXECUTIVE PROFILE
+Highly skilled backend architect with 12 years building large-scale distributed systems. Expert in Python, Go, and system design. Multiple successful leadership roles.
+
+CAREER HISTORY
+
+Principal Engineer | Enterprise Systems Corp. (2022 - Present, 1 year)
+- Led architecture decisions for platform serving 50M+ daily active users
+- Designed event-driven microservices architecture using Kafka
+- Established engineering standards and mentored 8-person team
+- Tech: Python, Go, Kafka, PostgreSQL, Cassandra, Kubernetes, AWS
+
+Staff Backend Engineer | HighScale Labs (2019 - 2022, 3 years)
+- Architected real-time analytics platform processing 100K events/sec
+- Led performance optimization initiative reducing latency by 70%
+- Implemented service mesh with Istio for 50+ microservices
+- Mentored 5 engineers in distributed systems design
+- Tech: Go, Python, Kafka, PostgreSQL, Redis, Kubernetes, GCP, Istio
+
+Senior Engineer | WebScaleInc (2015 - 2019, 4 years)
+- Directed migration from monolith to microservices (100+ services)
+- Implemented gRPC for internal service communication
+- Led on-call rotation with 99.99% uptime SLA
+- Tech: Python, Go, PostgreSQL, RabbitMQ, Kubernetes, AWS
+
+Backend Developer | StartupPhase (2012 - 2015, 3 years)
+- Built core backend systems handling millions of requests
+- Implemented caching strategy with Redis and Memcached
+- Tech: Python, Django, PostgreSQL, Redis
+
+EDUCATION
+M.S. Computer Science - Distributed Systems Focus
+MIT, 2012
+
+B.S. Computer Science
+University of California, 2010
+
+TECHNICAL EXPERTISE
+Languages: Python (expert), Go (expert), Rust (intermediate)
+Architecture: Microservices, Event-Driven Systems, Domain-Driven Design
+Databases: PostgreSQL, Cassandra, Redis, Elasticsearch
+Message Systems: Kafka, RabbitMQ, gRPC
+Cloud: AWS (deep expertise), GCP, Azure basics
+Containerization: Docker (expert), Kubernetes (expert), Istio
+Monitoring: Prometheus, Grafana, ELK stack
+
+PUBLICATIONS & SPEAKING
+- "Scaling to Billions" - Conference talk at QConSF 2021
+- "Microservices Patterns" - Published in InfoQ
+- Regular contributor to distributed systems blogs
+- 5000+ GitHub stars across open-source projects
+
+PATENTS
+- 2 patents in distributed caching systems (2018, 2019)
+
+AWARDS
+- Best Technical Leadership Award 2022
+- Engineering Excellence Recognition 2020

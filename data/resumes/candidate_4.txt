@@ -1,0 +1,40 @@
+ALEX RODRIGUEZ
+alex.rodriguez@email.com | linkedin.com/in/alexrodriguez
+Austin, TX
+
+TECHNICAL PROFILE
+Passionate developer with 4 years of backend experience. Seeking to deepen expertise in system design and scalability.
+
+EMPLOYMENT
+
+Backend Developer | AppServices (2022 - Present, 1 year)
+- Developed Python microservices for order processing
+- Implemented PostgreSQL database optimizations
+- Worked with Docker for containerization
+- Tech: Python, FastAPI, PostgreSQL, Docker, AWS RDS
+
+Backend Developer | CloudTech (2020 - 2022, 2 years)
+- Built REST APIs with Python and Flask
+- Maintained internal tools and services
+- Some experience with Kubernetes deployments
+- Tech: Python, Flask, PostgreSQL, MongoDB
+
+Junior Developer | LocalStartup (2020 - 2020, 6 months)
+- Full-stack development with React and Flask
+- Database design and optimization
+- Tech: React, Python, Flask, PostgreSQL
+
+EDUCATION
+Bootcamp Certificate - Full Stack Web Development
+TechBootcamp, 2020
+
+SKILLS
+Languages: Python, JavaScript
+Backend: Flask, FastAPI, Node.js basics
+Databases: PostgreSQL, MongoDB
+Cloud: AWS basics, Docker
+Tools: Git, Linux, GitHub
+
+PERSONAL PROJECTS
+- Open source Flask library (200 GitHub stars)
+- Blog on Python backend development
